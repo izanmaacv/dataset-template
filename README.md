@@ -43,6 +43,7 @@
 | 場所 | 内容 |
 |---|---|
 | `meta.json` | 作品名、時間軸、配置設定 |
+| `meta.json` の `category_labels` | 分け方の表示名（形式 `1.1` 以降）。例: `{"house":{"ja":"寮"}}`。[アプリのデータ仕様](https://github.com/izanmaacv/relationship-visualizer/blob/main/DATA_SCHEMA.md#3-metajson) |
 | `characters/` | 人物。1人1ファイル |
 | `groups/` | グループ。1つ1ファイル |
 | `dist/dataset.json` | 配信用。buildで作る |

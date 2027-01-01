@@ -42,6 +42,7 @@ node tools/dataset.mjs build .
 ## Format version
 
 - Keep `meta.json` `schema_version` at the lowest format version that covers every field and value used by the dataset.
+- `category_labels` (format `1.1` or later) changes grouping labels; example: `{"house":{"ja":"寮"}}`. See the [app data schema](https://github.com/izanmaacv/relationship-visualizer/blob/main/DATA_SCHEMA.en.md#3-metajson).
 - When refreshing tools from a newer app, run `node tools/dataset.mjs version`. Do not raise `schema_version` unless the dataset uses fields or values from a newer format.
 - See the app's [CHANGELOG](https://github.com/izanmaacv/relationship-visualizer/blob/main/CHANGELOG.md) and [format-version rules](https://github.com/izanmaacv/relationship-visualizer/blob/main/DATA_SCHEMA.en.md#9-format-version-and-compatibility).
 
