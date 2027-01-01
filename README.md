@@ -21,10 +21,10 @@
 
 | 作品 | データ | 画面 |
 |---|---|---|
-| ヨーロッパの王室 | [dataset-european-royalty](https://github.com/izanmaacv/dataset-european-royalty) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-european-royalty@v1.0) |
-| 映画版ハリー・ポッター | [dataset-harry-potter-films](https://github.com/izanmaacv/dataset-harry-potter-films) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-harry-potter-films@v1.0) |
-| 本好きの下剋上 | [dataset-ascendance-of-a-bookworm](https://github.com/izanmaacv/dataset-ascendance-of-a-bookworm) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-ascendance-of-a-bookworm@v1.0) |
-| スター・ウォーズ | [dataset-star-wars](https://github.com/izanmaacv/dataset-star-wars) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-star-wars@v1.0) |
+| ヨーロッパの王室 | [dataset-european-royalty](https://github.com/izanmaacv/dataset-european-royalty) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-european-royalty) |
+| 映画版ハリー・ポッター | [dataset-harry-potter-films](https://github.com/izanmaacv/dataset-harry-potter-films) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-harry-potter-films) |
+| 本好きの下剋上 | [dataset-ascendance-of-a-bookworm](https://github.com/izanmaacv/dataset-ascendance-of-a-bookworm) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-ascendance-of-a-bookworm) |
+| スター・ウォーズ | [dataset-star-wars](https://github.com/izanmaacv/dataset-star-wars) | [開く](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-star-wars) |
 
 - ほかのデータセットは、GitHubのトピック [relationship-visualizer-dataset](https://github.com/topics/relationship-visualizer-dataset) で探せます。
 - 自分のデータセットにもこのトピックを付けると、一覧に並びます。
