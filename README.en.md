@@ -43,6 +43,7 @@
 | Path | Contents |
 |---|---|
 | `meta.json` | Work title, timeline, and layout |
+| `category_labels` in `meta.json` | Grouping labels (format `1.1` or later). Example: `{"house":{"ja":"寮"}}`. [App data schema](https://github.com/izanmaacv/relationship-visualizer/blob/main/DATA_SCHEMA.en.md#3-metajson) |
 | `characters/` | One file per person |
 | `groups/` | One file per group |
 | `dist/dataset.json` | Generated distribution file |

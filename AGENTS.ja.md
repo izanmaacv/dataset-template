@@ -43,6 +43,7 @@ node tools/dataset.mjs build .
 ## 形式の番号
 
 - `meta.json` の `schema_version` は、使う全フィールド・値を含む最小の形式番号にします。
+- `category_labels`（形式 `1.1` 以降）で分け方の表示名を変更できます。例: `{"house":{"ja":"寮"}}`。[アプリのデータ仕様](https://github.com/izanmaacv/relationship-visualizer/blob/main/DATA_SCHEMA.md#3-metajson)を参照してください。
 - 新しいアプリから道具を更新したら `node tools/dataset.mjs version` で番号を確認します。新しい形式の項目・値を使わない限り `schema_version` は上げません。
 - アプリの[変更履歴](https://github.com/izanmaacv/relationship-visualizer/blob/main/CHANGELOG.md)と[形式の番号と互換性](https://github.com/izanmaacv/relationship-visualizer/blob/main/DATA_SCHEMA.md#9-形式の番号と互換性)を参照します。
 
