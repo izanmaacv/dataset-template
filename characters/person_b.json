@@ -1,0 +1,15 @@
+{
+  "id": "person_b",
+  "appear_at": "vol1",
+  "states": [
+    {
+      "name": { "ja": "人物B", "en": "Person B" },
+      "status": "alive",
+      "summary": {
+        "ja": "置き換える見本の人物B。",
+        "en": "Person B in the replaceable sample."
+      }
+    }
+  ],
+  "relations": []
+}

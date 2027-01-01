@@ -1,0 +1,24 @@
+{
+  "id": "group_a",
+  "category": "faction",
+  "appear_at": "vol1",
+  "color": "#2563eb",
+  "states": [
+    {
+      "name": { "ja": "団体A", "en": "Group A" },
+      "status": "active",
+      "summary": {
+        "ja": "置き換える見本の団体。",
+        "en": "A group in the replaceable sample."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    { "id": "person_a" },
+    { "id": "person_b" },
+    { "id": "person_c" },
+    { "id": "person_d", "from": "vol2" }
+  ],
+  "relations": []
+}

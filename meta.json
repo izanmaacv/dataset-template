@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "id": "template-sample",
+  "title": {
+    "ja": "置き換える見本（架空）",
+    "en": "Replaceable Sample (Fictional)"
+  },
+  "default_lang": "ja",
+  "supported_langs": ["ja", "en"],
+  "timeline_mode": "discrete",
+  "timeline": [
+    { "id": "vol1", "order": 1, "label": { "ja": "第1巻", "en": "Volume 1" } },
+    { "id": "vol2", "order": 2, "label": { "ja": "第2巻", "en": "Volume 2" } }
+  ],
+  "custom_relation_types": [
+    {
+      "id": "x_heir",
+      "label": { "ja": "後継", "en": "Successor" },
+      "category": "political",
+      "directed": true,
+      "upper": "target",
+      "style": { "color": "#2563eb", "line": "solid" },
+      "strength": 5
+    }
+  ],
+  "layout": {
+    "network": {
+      "arrangement": "generations",
+      "lineage": ["child_of", "x_heir"]
+    },
+    "faction": { "group_by": "faction" }
+  }
+}

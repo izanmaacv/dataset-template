@@ -1,0 +1,36 @@
+{
+  "id": "person_d",
+  "appear_at": "vol1",
+  "states": [
+    {
+      "name": {
+        "ja": "人物D",
+        "en": "Person D"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "置き換える見本の人物D。",
+        "en": "Person D in the replaceable sample."
+      }
+    },
+    {
+      "from": "vol2",
+      "summary": {
+        "ja": "人物Aに仕え、人物Cの後を継ぐ。",
+        "en": "Serves Person A and succeeds Person C."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "type": "serves",
+      "target": "person_a",
+      "from": "vol2"
+    },
+    {
+      "type": "x_heir",
+      "target": "person_c",
+      "from": "vol2"
+    }
+  ]
+}

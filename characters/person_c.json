@@ -1,0 +1,18 @@
+{
+  "id": "person_c",
+  "appear_at": "vol1",
+  "states": [
+    {
+      "name": { "ja": "人物C", "en": "Person C" },
+      "status": "alive",
+      "summary": {
+        "ja": "置き換える見本の人物C。",
+        "en": "Person C in the replaceable sample."
+      }
+    }
+  ],
+  "relations": [
+    { "type": "child_of", "target": "person_a", "kind": "biological" },
+    { "type": "child_of", "target": "person_b", "kind": "biological" }
+  ]
+}
