@@ -10,7 +10,7 @@
 2. `AGENTS.md` を読み、`meta.json`・人物・グループを置き換えます。
 3. `node tools/dataset.mjs validate .` で検査します。
 4. `node tools/dataset.mjs build .` を実行し、`dist/dataset.json` もコミットします。
-5. 公開前に画面で確かめるときは、[ツール](https://relationship-visualizer.izanma-acv.workers.dev/)の左上の作品名→「手元の dataset.json を開く」で `dist/dataset.json` を選びます。画面へドラッグしても開けます。
+5. 公開前に画面で確かめるときは、[相関図ビューアー](https://relationship-visualizer.izanma-acv.workers.dev/)の左上の作品名→「手元の dataset.json を開く」で `dist/dataset.json` を選びます。画面へドラッグしても開けます。
    - ファイルはこのブラウザの中だけに保存し、どこにも送りません。
    - 公開しないデータも、この方法で自分だけで見られます。
 6. push 後、次のURLで表示します。
