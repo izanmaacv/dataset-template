@@ -21,10 +21,10 @@
 
 | Work | Data | Viewer |
 |---|---|---|
-| European royalty | [dataset-european-royalty](https://github.com/izanmaacv/dataset-european-royalty) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-european-royalty@v1.0) |
-| Harry Potter (films) | [dataset-harry-potter-films](https://github.com/izanmaacv/dataset-harry-potter-films) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-harry-potter-films@v1.0) |
-| Ascendance of a Bookworm | [dataset-ascendance-of-a-bookworm](https://github.com/izanmaacv/dataset-ascendance-of-a-bookworm) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-ascendance-of-a-bookworm@v1.0) |
-| Star Wars | [dataset-star-wars](https://github.com/izanmaacv/dataset-star-wars) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-star-wars@v1.0) |
+| European royalty | [dataset-european-royalty](https://github.com/izanmaacv/dataset-european-royalty) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-european-royalty) |
+| Harry Potter (films) | [dataset-harry-potter-films](https://github.com/izanmaacv/dataset-harry-potter-films) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-harry-potter-films) |
+| Ascendance of a Bookworm | [dataset-ascendance-of-a-bookworm](https://github.com/izanmaacv/dataset-ascendance-of-a-bookworm) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-ascendance-of-a-bookworm) |
+| Star Wars | [dataset-star-wars](https://github.com/izanmaacv/dataset-star-wars) | [Open](https://relationship-visualizer.izanma-acv.workers.dev/?data=izanmaacv/dataset-star-wars) |
 
 - Find more datasets under the GitHub topic [relationship-visualizer-dataset](https://github.com/topics/relationship-visualizer-dataset).
 - Add this topic to your own dataset to list it there.
